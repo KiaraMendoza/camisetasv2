@@ -1,22 +1,26 @@
 {
-  "name": "tshirt-ecommerce-monorepo",
+  "name": "tshirt-ecommerce",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "dev": "turbo run dev",
     "build": "turbo run build",
+    "test": "turbo run test",
     "lint": "turbo run lint",
     "clean": "turbo run clean && rm -rf node_modules",
-    "strapi": "pnpm --filter @tshirt/strapi",
-    "medusa": "pnpm --filter @tshirt/medusa",
-    "storefront": "pnpm --filter @tshirt/storefront"
+    "strapi": "npm run dev --workspace=@tshirt/strapi",
+    "medusa": "npm run dev --workspace=@tshirt/medusa",
+    "storefront": "npm run dev --workspace=@tshirt/storefront"
   },
   "devDependencies": {
     "turbo": "^1.13.4"
   },
-  "packageManager": "pnpm@10.0.0",
   "engines": {
-    "node": ">=18.0.0",
-    "pnpm": ">=9.0.0"
+    "node": ">=18.0.0 <19.0.0",
+    "npm": ">=8.0.0"
   }
 }

@@ -25,8 +25,7 @@ const ADMIN_CORS =
   process.env.ADMIN_CORS || "http://localhost:7000,http://localhost:7001";
 const STORE_CORS = process.env.STORE_CORS || "http://localhost:3000";
 const DATABASE_URL =
-  process.env.DATABASE_URL || "postgres://localhost/medusa_tshirt";
-const DATABASE_SSL = process.env.DATABASE_SSL === "true";
+  process.env.DATABASE_URL || "postgres://localhost/medusa_store";
 const REDIS_URL = process.env.REDIS_URL || "redis://localhost:6379";
 
 const plugins = [
@@ -89,7 +88,6 @@ module.exports = {
     database_type: "postgres",
     store_cors: STORE_CORS,
     admin_cors: ADMIN_CORS,
-    database_extra: DATABASE_SSL ? { ssl: { rejectUnauthorized: false } } : {},
   },
   plugins,
   modules,
