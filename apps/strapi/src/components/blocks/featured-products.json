@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_blocks_featured_products",
+  "info": {
+    "displayName": "Featured Products",
+    "description": "Showcase featured products from Medusa"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "medusaProductIds": {
+      "type": "json",
+      "required": true
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["grid", "carousel"],
+      "default": "grid"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_blocks_promo_banners",
+  "info": {
+    "displayName": "Promo Banner",
+    "description": "Promotional banner section"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#FFFFFF"
+    },
+    "ctaText": {
+      "type": "string"
+    },
+    "ctaLink": {
+      "type": "string"
+    }
+  }
+}

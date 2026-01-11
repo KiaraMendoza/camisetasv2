@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_contents",
+  "info": {
+    "singularName": "product-content",
+    "pluralName": "product-contents",
+    "displayName": "Product Content",
+    "description": "Marketing content for products (linked by Medusa product ID)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "medusaProductId": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "fitType": {
+      "type": "enumeration",
+      "enum": ["regular", "oversized", "slim", "relaxed"],
+      "default": "regular"
+    },
+    "fabricDescription": {
+      "type": "richtext"
+    },
+    "careInstructions": {
+      "type": "richtext"
+    },
+    "lifestyleImages": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"]
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "product.feature"
+    },
+    "sizeGuide": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::size-guide.size-guide"
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    }
+  }
+}

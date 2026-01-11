@@ -1,0 +1,193 @@
+{
+  "store": {
+    "currencies": ["usd", "eur"],
+    "default_currency_code": "usd",
+    "swap_link_template": "http://localhost:3000/swap={swap_id}",
+    "payment_link_template": "http://localhost:3000/payment={payment_id}",
+    "invite_link_template": "http://localhost:3000/invite={invite_token}"
+  },
+  "users": [
+    {
+      "email": "admin@tshirt.com",
+      "password": "supersecret"
+    }
+  ],
+  "regions": [
+    {
+      "name": "United States",
+      "currency_code": "usd",
+      "tax_rate": 0,
+      "payment_providers": ["manual", "stripe", "paypal"],
+      "fulfillment_providers": ["manual"],
+      "countries": ["us"]
+    },
+    {
+      "name": "Europe",
+      "currency_code": "eur",
+      "tax_rate": 0,
+      "payment_providers": ["manual", "stripe", "paypal"],
+      "fulfillment_providers": ["manual"],
+      "countries": ["de", "fr", "es", "it", "gb"]
+    }
+  ],
+  "shipping_options": [
+    {
+      "name": "Standard Shipping",
+      "region_id": "reg_01",
+      "provider_id": "manual",
+      "price_type": "flat_rate",
+      "amount": 500
+    },
+    {
+      "name": "Express Shipping",
+      "region_id": "reg_01",
+      "provider_id": "manual",
+      "price_type": "flat_rate",
+      "amount": 1500
+    }
+  ],
+  "products": [
+    {
+      "title": "Classic Black Tee",
+      "subtitle": "Essential everyday t-shirt",
+      "description": "Premium cotton t-shirt in classic black. Perfect for any occasion.",
+      "handle": "classic-black-tee",
+      "is_giftcard": false,
+      "weight": 200,
+      "images": [],
+      "options": [
+        {
+          "title": "Size",
+          "values": ["XS", "S", "M", "L", "XL", "XXL"]
+        },
+        {
+          "title": "Color",
+          "values": ["Black"]
+        }
+      ],
+      "variants": [
+        {
+          "title": "XS / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "XS" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "S / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "S" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "M / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "M" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "L / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "L" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "XL / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "XL" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "XXL / Black",
+          "prices": [
+            { "currency_code": "usd", "amount": 2900 },
+            { "currency_code": "eur", "amount": 2700 }
+          ],
+          "options": [{ "value": "XXL" }, { "value": "Black" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        }
+      ]
+    },
+    {
+      "title": "Oversized White Tee",
+      "subtitle": "Relaxed fit oversized tee",
+      "description": "Premium oversized t-shirt in white. Contemporary streetwear style.",
+      "handle": "oversized-white-tee",
+      "is_giftcard": false,
+      "weight": 250,
+      "images": [],
+      "options": [
+        {
+          "title": "Size",
+          "values": ["S", "M", "L", "XL"]
+        },
+        {
+          "title": "Color",
+          "values": ["White"]
+        }
+      ],
+      "variants": [
+        {
+          "title": "S / White",
+          "prices": [
+            { "currency_code": "usd", "amount": 3400 },
+            { "currency_code": "eur", "amount": 3200 }
+          ],
+          "options": [{ "value": "S" }, { "value": "White" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "M / White",
+          "prices": [
+            { "currency_code": "usd", "amount": 3400 },
+            { "currency_code": "eur", "amount": 3200 }
+          ],
+          "options": [{ "value": "M" }, { "value": "White" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "L / White",
+          "prices": [
+            { "currency_code": "usd", "amount": 3400 },
+            { "currency_code": "eur", "amount": 3200 }
+          ],
+          "options": [{ "value": "L" }, { "value": "White" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        },
+        {
+          "title": "XL / White",
+          "prices": [
+            { "currency_code": "usd", "amount": 3400 },
+            { "currency_code": "eur", "amount": 3200 }
+          ],
+          "options": [{ "value": "XL" }, { "value": "White" }],
+          "inventory_quantity": 100,
+          "manage_inventory": true
+        }
+      ]
+    }
+  ]
+}

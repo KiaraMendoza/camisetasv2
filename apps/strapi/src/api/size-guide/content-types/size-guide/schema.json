@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "size_guides",
+  "info": {
+    "singularName": "size-guide",
+    "pluralName": "size-guides",
+    "displayName": "Size Guide",
+    "description": "Size charts and fit information"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "measurements": {
+      "type": "component",
+      "repeatable": true,
+      "component": "size.measurement"
+    },
+    "fitGuide": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

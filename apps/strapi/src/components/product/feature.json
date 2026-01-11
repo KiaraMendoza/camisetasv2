@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_product_features",
+  "info": {
+    "displayName": "Product Feature",
+    "description": "Product feature or highlight"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "icon": {
+      "type": "string"
+    }
+  }
+}

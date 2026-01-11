@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+pnpm-lock.yaml
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+dist
+build
+.next
+.turbo
+.cache
+coverage
+*.tsbuildinfo
+.strapi
+.tmp
+.medusa
+uploads
+.vercel

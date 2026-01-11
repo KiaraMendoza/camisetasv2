@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_size_measurements",
+  "info": {
+    "displayName": "Size Measurement",
+    "description": "Size measurements for size guide"
+  },
+  "options": {},
+  "attributes": {
+    "size": {
+      "type": "string",
+      "required": true
+    },
+    "chest": {
+      "type": "string"
+    },
+    "length": {
+      "type": "string"
+    },
+    "shoulder": {
+      "type": "string"
+    },
+    "sleeve": {
+      "type": "string"
+    }
+  }
+}

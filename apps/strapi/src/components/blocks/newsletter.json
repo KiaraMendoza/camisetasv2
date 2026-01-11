@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_newsletters",
+  "info": {
+    "displayName": "Newsletter",
+    "description": "Newsletter signup section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "Enter your email"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Subscribe"
+    }
+  }
+}
